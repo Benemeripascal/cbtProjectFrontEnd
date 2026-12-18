@@ -1,0 +1,55 @@
+.custom-toast {
+  border: 1px solid #374151 !important;
+  border-radius: 14px !important;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.3) !important;
+  padding: 14px 18px !important;
+}
+
+.custom-toast-title {
+  font-family: Inter, system-ui, sans-serif !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+}
+
+.custom-toast-progress {
+  background: #8b5cf6 !important;
+}
+
+.swal2-container.swal2-top-end {
+  padding: 20px !important;
+}
+
+@media (max-width: 480px) {
+  .swal2-container.swal2-top-end {
+    padding: 12px !important;
+  }
+
+  .custom-toast {
+    width: calc(100vw - 24px) !important;
+  }
+}
+
+/*  */
+
+/* 
+
+.custom-toast {
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+  border-radius: 14px !important;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.3) !important;
+  padding: 14px 18px !important;
+}
+
+.custom-toast-title {
+  font-family: Inter, system-ui, sans-serif !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+}
+
+.custom-toast-progress {
+  background: #a78bfa !important;
+}
+
+.swal2-container.swal2-top-end {
+  padding: 20px !important;
+} */

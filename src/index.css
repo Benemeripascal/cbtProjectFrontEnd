@@ -1,0 +1,141 @@
+@import "tailwindcss";
+
+@theme {
+  --breakpoint-sm: 480px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 976px;
+  --breakpoint-xl: 1440px;
+  --spacing-btnTranslate: -2px --color-brightRed: hsl(12, 88%, 59%);
+  --color-brightRedLight: hsl(12, 88%, 69%);
+  --color-brightRedSupLight: hsl(12, 88%, 95%);
+  --color-darkBlue: hsl(228, 39%, 23%);
+  --color-darkGrayishBlue: hsl(227, 12%, 61%);
+  --color-veryDarkBlue: hsl(233, 12%, 13%);
+  --color-veryPaleRed: hsl(13, 100%, 96%);
+  --color-veryLightGray: hsl(0, 0%, 98%);
+  --color-bgDarkred: rgb(31, 1, 1);
+  --color-darkyellow: rgb(248, 153, 1);
+
+  --drop-shadow-3xl: 0 28px 56px rgba(246, 166, 35, 0.28);
+  --drop-shadow-mxl: 0 6px 30px rgba(0, 0, 0, 0.08);
+}
+
+.boxer {
+  border-image: fill 1
+    linear-gradient(90deg, rgba(0, 0, 0, 0.664), rgba(0, 0, 0, 0.555));
+}
+
+.show_case_container {
+  box-shadow: 0 4px 22px rgba(0, 0, 0, 0.08);
+}
+.g-footer {
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.76), transparent 60%);
+}
+.textp {
+  font-size: clamp(1.6rem, 4vw, 2.7rem);
+}
+.activebar {
+  left: 0;
+}
+
+input[type="checkbox"] {
+  position: relative;
+  appearance: none;
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+  display: grid;
+  place-content: center;
+  border: 2px solid rgb(145, 13, 239);
+}
+input[type="checkbox"]::before {
+  content: "";
+  height: 20px;
+  width: 20px;
+  background-color: rgb(145, 13, 239);
+  border-radius: 50%;
+  transition: 200ms ease;
+  opacity: 0;
+
+  /* box-shadow: 0 0 6px rgb(145, 13, 239); */
+}
+input[type="checkbox"]::after {
+  position: absolute;
+  content: "";
+  height: 11px;
+  width: 5px;
+  border: solid #fff;
+  border-width: 0 3px 3px 0;
+  top: 2px;
+  left: 6px;
+  transform: rotate(45deg);
+  transition: 200ms ease;
+  opacity: 0;
+}
+
+input[type="checkbox"]:checked::after,
+input[type="checkbox"]:checked::before {
+  opacity: 1;
+}
+
+
+
+
+/* The container wrapping the toggle */
+.toggle-switch {
+  position: relative;
+  display: inline-block;
+  width: 50px;
+  height: 26px;
+}
+
+/* Hide the default browser checkbox */
+.toggle-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+/* The track of the switch */
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  border-radius: 26px;
+  transition: background-color 0.3s ease;
+}
+
+/* The moving circular button (thumb) inside the switch */
+.slider::before {
+  content: "";
+  position: absolute;
+  height: 20px;
+  width: 20px;
+  left: 3px;
+  bottom: 3px;
+  background-color: white;
+  border-radius: 50%;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+/* Change the track background color when checked */
+.toggle-switch input:checked + .slider {
+  background-color: oklch(0.58 0.23 277.07); /* Green */
+}
+
+/* Move the circular thumb to the right when checked */
+.toggle-switch input:checked + .slider::before {
+  transform: translateX(24px);
+}
+
+/* Optional: Add a focus ring around the slider for keyboard navigation accessibility */
+.toggle-switch input:focus-visible + .slider {
+  outline: 2px solid #2196F3;
+  outline-offset: 2px;
+}
+
